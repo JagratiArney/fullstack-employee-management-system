@@ -198,9 +198,10 @@ Open the local URL displayed in the terminal, usually:
 ### Login Page
 
 ![EMS Login Page](screenshots/login.png)
+
 ### Admin Dashboard
 
-![EMS Admin Dashboard](screenshots/admin-dashboard.png)
+![EMS Admin Dashboard](screenshots/AdminDashboard.png)
 
 ### Employee Dashboard
 
