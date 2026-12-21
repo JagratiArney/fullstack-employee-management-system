@@ -195,7 +195,9 @@ Open the local URL displayed in the terminal, usually:
 
 ## 📸 Screenshots
 
-Screenshots of the Login Page, Admin Dashboard, and Employee Dashboard can be added here.
+### Login Page
+
+![EMS Login Page](screenshots/login.png)
 
 ## 👨‍💻 Developer
 
